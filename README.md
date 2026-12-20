@@ -1,4 +1,4 @@
-# Hi, I'm ykmnv 👋
+# Hi, I'm Yakhyo 👋
 
 **Python & full-stack developer.** I build web apps, Telegram bots and fast business websites.
 
