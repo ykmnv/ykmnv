@@ -68,6 +68,6 @@ A Debian-based Xfce desktop live ISO with the Calamares installer.
 
 Have a project in mind? I reply within a few hours.
 
-[![Email](https://img.shields.io/badge/Email-[devw04709@gmail.com]-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:[devw04709@gmail.com])
-[![Telegram](https://img.shields.io/badge/Telegram-@[ykmny]-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/[ykmny])
+[![Email](https://img.shields.io/badge/Email-devw04709@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:[devw04709@gmail.com])
+[![Telegram](https://img.shields.io/badge/Telegram-@ykmny-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/[ykmny])
 [![Discord](https://img.shields.io/badge/Discord-ykmnv-7289DA?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/ykmnv)
